@@ -1,1 +1,0 @@
-console.log("O praze-certo esta no ar")
